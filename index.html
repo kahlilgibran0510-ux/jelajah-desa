@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jelajah Desa — Wisata Alam, Budaya, Kuliner &amp; UMKM Lokal</title>
+    <meta
+      name="description"
+      content="Jelajah Desa adalah portal resmi Desa Wisata Sukamaju, Kec. Lembah Asri, Kab. Harmoni. Temukan destinasi alam, sanggar budaya batik, kuliner khas, produk UMKM lokal, dan agenda festival desa."
+    />
+    <meta
+      name="keywords"
+      content="Jelajah Desa, desa wisata, wisata alam, budaya desa, kuliner tradisional, UMKM lokal, batik desa, agrowisata, homestay desa"
+    />
+    <meta name="author" content="Jelajah Desa - Desa Wisata Sukamaju" />
+    <meta name="theme-color" content="#1E3F2B" />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="id_ID" />
+    <meta
+      property="og:title"
+      content="Jelajah Desa — Pesona Alam, Budaya &amp; UMKM Desa Wisata"
+    />
+    <meta
+      property="og:description"
+      content="Nikmati keindahan terasering, air terjun alami, workshop membatik, kuliner autentik, dan produk UMKM khas Desa Wisata Sukamaju."
+    />
+    <meta property="og:image" content="./assets/images/hero-village.jpg" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS CDN & Palette Configuration -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              forest: {
+                900: "#163020",
+                800: "#1E3F2B",
+                700: "#2D5A3F",
+                100: "#E8EFEA",
+              },
+              cream: {
+                50: "#FAF6EF",
+              },
+              sand: {
+                100: "#F2E9DB",
+                200: "#E6D7C1",
+              },
+              soil: {
+                800: "#3C2F27",
+                600: "#66554A",
+              },
+              terracotta: {
+                500: "#C86D44",
+                600: "#B25A33",
+              },
+              gold: {
+                500: "#D4A34A",
+                400: "#E3B868",
+              },
+            },
+            fontFamily: {
+              sans: ['"Plus Jakarta Sans"', "system-ui", "sans-serif"],
+              display: ['"Fraunces"', "Georgia", "serif"],
+            },
+          },
+        },
+      };
+    </script>
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="./css/styles.css" />
+
+    <!-- Structured Data (SEO JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "TouristDestination",
+        "name": "Jelajah Desa — Desa Wisata Sukamaju",
+        "description": "Desa wisata bernuansa alam, budaya batik, agrowisata kopi, kuliner tradisional, dan produk UMKM lokal.",
+        "touristType": ["EcoTourism", "CulturalTourism", "AgroTourism"],
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Jl. Raya Lembah Asri No. 18, Desa Sukamaju",
+          "addressLocality": "Kec. Lembah Asri",
+          "addressRegion": "Kab. Harmoni",
+          "addressCountry": "ID"
+        }
+      }
+    </script>
+  </head>
+
+  <body class="bg-cream-50 text-soil-800 antialiased selection:bg-forest-800 selection:text-white">
+    <!-- ==================== NAVBAR ==================== -->
+    <header
+      id="navbar"
+      class="fixed inset-x-0 top-0 z-50 transition-all duration-300 navbar-transparent text-white"
+    >
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex h-20 items-center justify-between gap-4">
+          <!-- Brand Logo -->
+          <a
+            href="#beranda"
+            class="flex items-center gap-3 group focus:outline-none"
+            aria-label="Beranda Jelajah Desa"
+          >
+            <img
+              src="./assets/images/favicon.svg"
+              alt="Logo Jelajah Desa"
+              class="h-10 w-10 rounded-xl shadow-md transition-transform duration-300 group-hover:scale-105"
+            />
+            <div>
+              <span class="font-display text-xl font-bold tracking-tight block leading-none">
+                Jelajah Desa
+              </span>
+              <span
+                id="nav-subtitle"
+                class="text-[11px] font-medium tracking-wider uppercase opacity-85 block mt-1"
+              >
+                Desa Wisata Sukamaju
+              </span>
+            </div>
+          </a>
+
+          <!-- Desktop Menu -->
+          <nav class="hidden lg:flex items-center gap-6 text-sm font-medium" aria-label="Navigasi Utama">
+            <a href="#beranda" class="nav-link hover:text-gold-400 transition-colors">Beranda</a>
+            <a href="#tentang-desa" class="nav-link hover:text-gold-400 transition-colors">Tentang Desa</a>
+            <a href="#destinasi" class="nav-link hover:text-gold-400 transition-colors">Destinasi</a>
+            <a href="#budaya-kuliner" class="nav-link hover:text-gold-400 transition-colors">Budaya &amp; Kuliner</a>
+            <a href="#umkm" class="nav-link hover:text-gold-400 transition-colors">UMKM</a>
+            <a href="#galeri" class="nav-link hover:text-gold-400 transition-colors">Galeri</a>
+            <a href="#kontak" class="nav-link hover:text-gold-400 transition-colors">Kontak</a>
+          </nav>
+
+          <!-- Desktop CTA & Mobile Toggle -->
+          <div class="flex items-center gap-3">
+            <a
+              href="#kontak"
+              class="hidden sm:inline-flex items-center gap-2 rounded-full bg-terracotta-500 px-5 py-2.5 text-sm font-semibold text-white shadow-md transition-all hover:bg-terracotta-600 hover:shadow-lg active:scale-95"
+            >
+              <span>Kunjungi Sekarang</span>
+              <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+              </svg>
+            </a>
+
+            <button
+              id="mobile-menu-btn"
+              type="button"
+              class="lg:hidden inline-flex items-center justify-center rounded-xl p-2.5 transition hover:bg-white/15 focus:outline-none"
+              aria-label="Buka menu navigasi"
+              aria-expanded="false"
+            >
+              <svg id="menu-icon-open" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+              </svg>
+              <svg id="menu-icon-close" class="h-6 w-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer Menu -->
+      <div
+        id="mobile-menu"
+        class="lg:hidden hidden border-t border-sand-200/70 bg-cream-50 text-soil-800 shadow-xl"
+      >
+        <div class="space-y-1 px-4 py-4">
+          <a href="#beranda" class="mobile-nav-link block rounded-xl px-4 py-2.5 text-base font-medium hover:bg-sand-100">Beranda</a>
+          <a href="#tentang-desa" class="mobile-nav-link block rounded-xl px-4 py-2.5 text-base font-medium hover:bg-sand-100">Tentang Desa</a>
+          <a href="#destinasi" class="mobile-nav-link block rounded-xl px-4 py-2.5 text-base font-medium hover:bg-sand-100">Destinasi</a>
+          <a href="#budaya-kuliner" class="mobile-nav-link block rounded-xl px-4 py-2.5 text-base font-medium hover:bg-sand-100">Budaya &amp; Kuliner</a>
+          <a href="#umkm" class="mobile-nav-link block rounded-xl px-4 py-2.5 text-base font-medium hover:bg-sand-100">UMKM</a>
+          <a href="#galeri" class="mobile-nav-link block rounded-xl px-4 py-2.5 text-base font-medium hover:bg-sand-100">Galeri &amp; Agenda</a>
+          <a href="#kontak" class="mobile-nav-link block rounded-xl px-4 py-2.5 text-base font-medium hover:bg-sand-100">Kontak</a>
+          <div class="pt-2">
+            <a
+              href="#kontak"
+              class="mobile-nav-link flex w-full items-center justify-center gap-2 rounded-full bg-terracotta-500 px-5 py-3 text-sm font-semibold text-white shadow-md hover:bg-terracotta-600"
+            >
+              Kunjungi Sekarang
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ==================== HERO SECTION ==================== -->
+      <section id="beranda" class="relative min-h-[92vh] flex items-center overflow-hidden bg-forest-900">
+        <div class="absolute inset-0">
+          <img
+            src="./assets/images/hero-village.jpg"
+            alt="Panorama sawah terasering hijau dan pendopo joglo Desa Wisata Sukamaju saat matahari terbit"
+            class="hero-image h-full w-full object-cover"
+          />
+          <div
+            class="absolute inset-0 bg-gradient-to-r from-forest-900/90 via-forest-900/65 to-forest-900/35"
+          ></div>
+          <div
+            class="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-cream-50 via-cream-50/35 to-transparent"
+          ></div>
+        </div>
+
+        <div class="relative z-10 mx-auto max-w-7xl px-4 pt-28 pb-20 sm:px-6 lg:px-8 w-full">
+          <div class="max-w-3xl">
+            <div
+              class="inline-flex items-center gap-2 rounded-full border border-gold-400/45 bg-forest-900/65 px-4 py-1.5 text-xs sm:text-sm font-medium text-gold-400 backdrop-blur-md mb-6"
+            >
+              <span class="h-2 w-2 rounded-full bg-gold-400 animate-pulse"></span>
+              <span id="hero-location-badge">Desa Wisata Sukamaju • Kec. Lembah Asri, Kab. Harmoni</span>
+            </div>
+
+            <h1
+              class="font-display text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl leading-[1.12]"
+            >
+              Harmoni Alam, Tradisi Hangat, dan Cita Rasa Asli Desa
+            </h1>
+
+            <p class="mt-6 text-base sm:text-lg text-cream-50/90 max-w-2xl leading-relaxed">
+              Nikmati kesegaran air terjun lereng gunung, belajar membatik langsung bersama maestro lokal,
+              hingga mencicipi sajian kuliner kampung dan kopi sangrai UMKM Desa Sukamaju.
+            </p>
+
+            <div class="mt-9 flex flex-wrap items-center gap-4">
+              <a
+                href="#destinasi"
+                class="inline-flex items-center gap-2.5 rounded-full bg-terracotta-500 px-7 py-3.5 text-sm sm:text-base font-semibold text-white shadow-lg transition-all hover:bg-terracotta-600 hover:-translate-y-0.5"
+              >
+                <span>Jelajahi Destinasi</span>
+                <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 13.5 12 21m0 0-7.5-7.5M12 21V3" />
+                </svg>
+              </a>
+
+              <a
+                href="#kontak"
+                class="inline-flex items-center gap-2.5 rounded-full border border-white/40 bg-white/10 px-7 py-3.5 text-sm sm:text-base font-semibold text-white backdrop-blur-md transition-all hover:bg-white/20 hover:-translate-y-0.5"
+              >
+                <svg class="h-5 w-5 text-gold-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"
+                  />
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z"
+                  />
+                </svg>
+                <span>Lihat Peta</span>
+              </a>
+            </div>
+
+            <!-- Hero Highlight Pills -->
+            <div class="mt-12 grid grid-cols-1 sm:grid-cols-3 gap-3 max-w-2xl">
+              <div class="rounded-2xl border border-white/15 bg-forest-900/55 px-4 py-3 backdrop-blur-md">
+                <p class="text-xs uppercase tracking-wider text-gold-400 font-semibold">Ekowisata Asri</p>
+                <p class="text-sm text-white/90 mt-0.5">Air terjun, terasering &amp; jalur sepeda</p>
+              </div>
+              <div class="rounded-2xl border border-white/15 bg-forest-900/55 px-4 py-3 backdrop-blur-md">
+                <p class="text-xs uppercase tracking-wider text-gold-400 font-semibold">Karya Warga</p>
+                <p class="text-sm text-white/90 mt-0.5">Batik ecoprint, bambu &amp; kopi lereng</p>
+              </div>
+              <div class="rounded-2xl border border-white/15 bg-forest-900/55 px-4 py-3 backdrop-blur-md">
+                <p class="text-xs uppercase tracking-wider text-gold-400 font-semibold">Homestay Nyaman</p>
+                <p class="text-sm text-white/90 mt-0.5">Pengalaman tinggal di rumah joglo</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== TENTANG DESA ==================== -->
+      <section id="tentang-desa" class="py-20 lg:py-24 pattern-dots">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <!-- Image Stack -->
+            <div class="lg:col-span-6 reveal">
+              <div class="relative">
+                <div class="overflow-hidden rounded-3xl shadow-xl border-4 border-white">
+                  <img
+                    src="./assets/images/dest-farm.jpg"
+                    alt="Suasana kebun agrowisata organik dan perbukitan hijau Desa Wisata Sukamaju"
+                    class="w-full h-[380px] sm:h-[450px] object-cover"
+                    loading="lazy"
+                  />
+                </div>
+                <!-- Floating Badge Card -->
+                <div
+                  class="mt-4 sm:mt-0 sm:absolute sm:-bottom-6 sm:-right-4 max-w-xs rounded-2xl bg-forest-800 p-5 text-white shadow-2xl border border-gold-500/30"
+                >
+                  <p class="text-xs font-semibold uppercase tracking-widest text-gold-400">
+                    Desa Wisata Berkelanjutan
+                  </p>
+                  <p class="mt-1.5 text-sm leading-relaxed text-cream-50/90">
+                    Dikelola secara gotong royong oleh Pokdarwis dan masyarakat lokal untuk menjaga kelestarian alam dan tradisi.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Story & Stats -->
+            <div class="lg:col-span-6 reveal">
+              <span
+                class="inline-flex items-center gap-2 rounded-full bg-forest-100 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-forest-800"
+              >
+                Tentang Desa Kami
+              </span>
+              <h2 class="mt-4 font-display text-3xl sm:text-4xl font-bold text-forest-900 leading-tight">
+                Warisan Alam Lembah Asri yang Terjaga Lintas Generasi
+              </h2>
+              <p class="mt-5 text-soil-600 leading-relaxed text-base sm:text-lg">
+                Berada di kaki perbukitan hijau dengan mata air jernih dan tanah subur,
+                <strong class="text-forest-800">Desa Wisata Sukamaju</strong> tumbuh dari tradisi agraris yang
+                menjunjung tinggi kearifan lokal. Setiap kunjungan Anda turut menggerakkan ekonomi petani kopi,
+                pengrajin batik ecoprint, dan pelaku UMKM setempat.
+              </p>
+              <p class="mt-3 text-soil-600 leading-relaxed">
+                Dari trekking pagi menuju air terjun, belajar menganyam bambu di pendopo, hingga menikmati makan malam
+                nasi liwet bersama keluarga angkat di homestay—semua dirancang untuk membawa pulang cerita yang berkesan.
+              </p>
+
+              <!-- 4 Key Statistics -->
+              <div class="mt-8 grid grid-cols-2 sm:grid-cols-4 gap-4">
+                <div class="rounded-2xl bg-sand-100 p-4 border border-sand-200 text-center">
+                  <p class="font-display text-2xl sm:text-3xl font-bold text-forest-800">12+</p>
+                  <p class="mt-1 text-xs font-medium text-soil-600">Destinasi Wisata</p>
+                </div>
+                <div class="rounded-2xl bg-sand-100 p-4 border border-sand-200 text-center">
+                  <p class="font-display text-2xl sm:text-3xl font-bold text-terracotta-600">45+</p>
+                  <p class="mt-1 text-xs font-medium text-soil-600">Pengrajin &amp; UMKM</p>
+                </div>
+                <div class="rounded-2xl bg-sand-100 p-4 border border-sand-200 text-center">
+                  <p class="font-display text-2xl sm:text-3xl font-bold text-forest-800">8</p>
+                  <p class="mt-1 text-xs font-medium text-soil-600">Acara Tahunan</p>
+                </div>
+                <div class="rounded-2xl bg-sand-100 p-4 border border-sand-200 text-center">
+                  <p class="font-display text-2xl sm:text-3xl font-bold text-gold-500">4.9★</p>
+                  <p class="mt-1 text-xs font-medium text-soil-600">Ulasan Wisatawan</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== DESTINASI WISATA ==================== -->
+      <section id="destinasi" class="py-20 lg:py-24 bg-sand-100/70 border-y border-sand-200/80">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <!-- Section Header -->
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 reveal">
+            <div class="max-w-2xl">
+              <span
+                class="inline-flex items-center gap-2 rounded-full bg-terracotta-500/15 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-terracotta-600"
+              >
+                Destinasi Unggulan
+              </span>
+              <h2 class="mt-3 font-display text-3xl sm:text-4xl font-bold text-forest-900">
+                Jelajahi Sudut Terbaik Desa
+              </h2>
+              <p class="mt-3 text-soil-600">
+                Temukan wisata alam menyegarkan, pengalaman budaya autentik, hingga kebun edukasi ramah keluarga.
+              </p>
+            </div>
+
+            <!-- Search & Category Filter -->
+            <div class="flex flex-col sm:flex-row gap-3 w-full lg:w-auto">
+              <div class="relative sm:w-64">
+                <svg
+                  class="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-soil-600"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z"
+                  />
+                </svg>
+                <input
+                  id="destination-search"
+                  type="search"
+                  placeholder="Cari destinasi..."
+                  aria-label="Cari destinasi wisata"
+                  class="w-full rounded-full border border-sand-200 bg-white py-2.5 pl-10 pr-4 text-sm text-soil-800 placeholder:text-soil-600/70 focus:border-forest-700 focus:outline-none focus:ring-2 focus:ring-forest-700/20"
+                />
+              </div>
+
+              <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filter kategori destinasi">
+                <button
+                  type="button"
+                  data-category="Semua"
+                  class="filter-btn active rounded-full border border-sand-200 bg-white px-4 py-2 text-xs sm:text-sm font-semibold text-soil-800 transition hover:border-forest-800"
+                >
+                  Semua
+                </button>
+                <button
+                  type="button"
+                  data-category="Alam"
+                  class="filter-btn rounded-full border border-sand-200 bg-white px-4 py-2 text-xs sm:text-sm font-semibold text-soil-800 transition hover:border-forest-800"
+                >
+                  Alam
+                </button>
+                <button
+                  type="button"
+                  data-category="Budaya"
+                  class="filter-btn rounded-full border border-sand-200 bg-white px-4 py-2 text-xs sm:text-sm font-semibold text-soil-800 transition hover:border-forest-800"
+                >
+                  Budaya
+                </button>
+                <button
+                  type="button"
+                  data-category="Edukasi"
+                  class="filter-btn rounded-full border border-sand-200 bg-white px-4 py-2 text-xs sm:text-sm font-semibold text-soil-800 transition hover:border-forest-800"
+                >
+                  Edukasi
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Destination Cards Grid -->
+          <div
+            id="destinations-grid"
+            class="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7"
+          ></div>
+
+          <!-- Empty State -->
+          <div
+            id="destinations-empty"
+            class="hidden mt-10 rounded-3xl border border-dashed border-sand-200 bg-white/80 p-10 text-center"
+          >
+            <p class="font-display text-xl font-semibold text-forest-900">Destinasi belum ditemukan</p>
+            <p class="mt-2 text-sm text-soil-600">
+              Coba kata kunci lain atau tampilkan semua kategori destinasi wisata desa.
+            </p>
+            <button
+              id="reset-filter-btn"
+              type="button"
+              class="mt-5 rounded-full bg-forest-800 px-5 py-2.5 text-sm font-semibold text-white hover:bg-forest-700"
+            >
+              Tampilkan Semua Destinasi
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== BUDAYA & KULINER ==================== -->
+      <section id="budaya-kuliner" class="py-20 lg:py-24 bg-forest-900 text-cream-50 relative overflow-hidden">
+        <div class="absolute -right-24 -top-24 h-80 w-80 rounded-full bg-gold-500/10 blur-3xl"></div>
+        <div class="absolute -left-24 -bottom-24 h-80 w-80 rounded-full bg-terracotta-500/15 blur-3xl"></div>
+
+        <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-6 reveal">
+              <span
+                class="inline-flex items-center gap-2 rounded-full bg-white/10 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-gold-400"
+              >
+                Budaya &amp; Kuliner Autentik
+              </span>
+              <h2 class="mt-4 font-display text-3xl sm:text-4xl font-bold text-white leading-tight">
+                Merayakan Tradisi Lewat Karya Tangan &amp; Hidangan Dapur Desa
+              </h2>
+              <p class="mt-4 text-cream-50/85 leading-relaxed">
+                Di Desa Sukamaju, budaya bukan sekadar tontonan—melainkan keseharian yang bisa Anda alami langsung.
+                Mulai dari mencanting batik motif alami hingga menyantap nasi liwet hangat di atas daun pisang.
+              </p>
+
+              <div class="mt-8 space-y-4">
+                <div class="flex gap-4 rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur-sm">
+                  <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-terracotta-500/25 text-gold-400">
+                    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        d="M9.53 16.122a3 3 0 0 0-5.78 1.128 2.25 2.25 0 0 1-2.4 2.245 4.5 4.5 0 0 0 8.4-2.245c0-.399-.078-.78-.22-1.128Zm0 0a15.998 15.998 0 0 0 3.388-1.62m-5.043-.025a15.994 15.994 0 0 1 1.622-3.395m3.42 3.42a15.995 15.995 0 0 0 4.764-4.648l3.876-5.814a1.151 1.151 0 0 0-1.597-1.597L14.146 6.32a15.996 15.996 0 0 0-4.649 4.763m3.42 3.42a6.776 6.776 0 0 0-3.42-3.42"
+                      />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="font-semibold text-white">Workshop Membatik &amp; Anyaman Bambu</h3>
+                    <p class="mt-1 text-sm text-cream-50/75">
+                      Sesi praktik 2 jam bersama pengrajin lokal; hasil karya batik dapat langsung Anda bawa pulang.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex gap-4 rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur-sm">
+                  <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-gold-500/25 text-gold-400">
+                    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        d="M12 8.25v-1.5m0 1.5c-1.355 0-2.697.056-4.024.166C6.845 8.51 6 9.473 6 10.608v2.513m6-4.871c1.355 0 2.697.056 4.024.166C17.155 8.51 18 9.473 18 10.608v2.513M15 8.25v-1.5m-6 1.5v-1.5m12 9.75-1.5.75a3.354 3.354 0 0 1-3 0 3.354 3.354 0 0 0-3 0 3.354 3.354 0 0 1-3 0 3.354 3.354 0 0 0-3 0 3.354 3.354 0 0 1-3 0L3 16.5m15-3.379a48.474 48.474 0 0 0-6-.371c-2.032 0-4.034.126-6 .371m12 0c.39.049.777.102 1.163.16 1.07.16 1.837 1.094 1.837 2.175v5.169c0 .621-.504 1.125-1.125 1.125H4.125A1.125 1.125 0 0 1 3 20.625v-5.17c0-1.08.768-2.014 1.837-2.174A47.78 47.78 0 0 1 6 13.12"
+                      />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="font-semibold text-white">Bancakan Liwet &amp; Wedang Rempah</h3>
+                    <p class="mt-1 text-sm text-cream-50/75">
+                      Dimasak dengan kayu bakar dari hasil panen kebun warga—segar, gurih, dan penuh kehangatan.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-8 flex flex-wrap gap-3">
+                <a
+                  href="#umkm"
+                  class="rounded-full bg-gold-500 px-6 py-3 text-sm font-semibold text-forest-900 shadow-md transition hover:bg-gold-400"
+                >
+                  Lihat Produk UMKM
+                </a>
+                <a
+                  href="#agenda"
+                  class="rounded-full border border-white/30 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
+                >
+                  Cek Jadwal Festival
+                </a>
+              </div>
+            </div>
+
+            <!-- Dual Visual Grid -->
+            <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-5 reveal">
+              <div class="overflow-hidden rounded-3xl border border-white/15 shadow-2xl sm:mt-8">
+                <img
+                  src="./assets/images/dest-heritage.jpg"
+                  alt="Aktivitas membatik dan menganyam bambu di Pendopo Budaya Desa"
+                  class="h-72 w-full object-cover transition duration-500 hover:scale-105"
+                  loading="lazy"
+                />
+              </div>
+              <div class="overflow-hidden rounded-3xl border border-white/15 shadow-2xl">
+                <img
+                  src="./assets/images/umkm-culinary.jpg"
+                  alt="Hidangan kuliner tradisional desa, kopi lereng, jamu herbal, dan kain batik"
+                  class="h-72 w-full object-cover transition duration-500 hover:scale-105"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== PRODUK UMKM & KULINER ==================== -->
+      <section id="umkm" class="py-20 lg:py-24">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 reveal">
+            <div class="max-w-2xl">
+              <span
+                class="inline-flex items-center gap-2 rounded-full bg-forest-100 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-forest-800"
+              >
+                Karya &amp; Cita Rasa Lokal
+              </span>
+              <h2 class="mt-3 font-display text-3xl sm:text-4xl font-bold text-forest-900">
+                Produk UMKM &amp; Kuliner Pilihan
+              </h2>
+              <p class="mt-3 text-soil-600">
+                Dukung pengrajin dan petani desa dengan memesan langsung produk unggulan melalui WhatsApp resmi Pokdarwis.
+              </p>
+            </div>
+            <a
+              id="umkm-all-wa"
+              href="#kontak"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 self-start rounded-full border border-forest-800/25 bg-white px-5 py-2.5 text-sm font-semibold text-forest-800 transition hover:bg-forest-800 hover:text-white"
+            >
+              Tanya Katalog Lengkap
+            </a>
+          </div>
+
+          <!-- UMKM Grid -->
+          <div
+            id="umkm-grid"
+            class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"
+          ></div>
+        </div>
+      </section>
+
+      <!-- ==================== GALERI & AGENDA ACARA ==================== -->
+      <section id="galeri" class="py-20 lg:py-24 bg-sand-100/70 border-y border-sand-200/80">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <!-- Gallery Header -->
+          <div class="text-center max-w-2xl mx-auto reveal">
+            <span
+              class="inline-flex items-center gap-2 rounded-full bg-terracotta-500/15 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-terracotta-600"
+            >
+              Galeri &amp; Kalender Desa
+            </span>
+            <h2 class="mt-3 font-display text-3xl sm:text-4xl font-bold text-forest-900">
+              Potret Kehidupan &amp; Agenda Festival
+            </h2>
+            <p class="mt-3 text-soil-600">
+              Klik foto untuk memperbesar dokumentasi kegiatan desa, atau catat jadwal acara budaya mendatang.
+            </p>
+          </div>
+
+          <!-- Gallery Grid -->
+          <div
+            id="gallery-grid"
+            class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"
+          ></div>
+
+          <!-- Agenda Acara -->
+          <div id="agenda" class="mt-16 reveal">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-7">
+              <div>
+                <h3 class="font-display text-2xl sm:text-3xl font-bold text-forest-900">
+                  Agenda Acara &amp; Festival Lokal
+                </h3>
+                <p class="text-sm text-soil-600 mt-1">
+                  Jadwal perayaan budaya, workshop akhir pekan, dan event komunitas di Desa Sukamaju.
+                </p>
+              </div>
+              <span class="inline-flex items-center gap-2 rounded-full bg-white px-4 py-1.5 text-xs font-semibold text-forest-800 border border-sand-200">
+                Terbuka untuk Umum
+              </span>
+            </div>
+
+            <div id="events-list" class="grid grid-cols-1 lg:grid-cols-3 gap-6"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== TESTIMONI PENGUNJUNG ==================== -->
+      <section id="testimoni" class="py-20 lg:py-24">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto reveal">
+            <span
+              class="inline-flex items-center gap-2 rounded-full bg-forest-100 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-forest-800"
+            >
+              Kata Mereka
+            </span>
+            <h2 class="mt-3 font-display text-3xl sm:text-4xl font-bold text-forest-900">
+              Cerita Hangat dari Para Pengunjung
+            </h2>
+            <p class="mt-3 text-soil-600">
+              Kesan wisatawan keluarga, komunitas hobi, hingga rombongan edukasi setelah berkunjung ke desa kami.
+            </p>
+          </div>
+
+          <div
+            id="testimonials-grid"
+            class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-7"
+          ></div>
+        </div>
+      </section>
+
+      <!-- ==================== KONTAK & PETA LOKASI ==================== -->
+      <section id="kontak" class="py-20 lg:py-24 bg-sand-100 border-t border-sand-200">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+            <!-- Contact Details & Map -->
+            <div class="lg:col-span-6 space-y-6 reveal">
+              <div>
+                <span
+                  class="inline-flex items-center gap-2 rounded-full bg-terracotta-500/15 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-terracotta-600"
+                >
+                  Rencanakan Kunjungan
+                </span>
+                <h2 class="mt-3 font-display text-3xl sm:text-4xl font-bold text-forest-900">
+                  Lokasi &amp; Pusat Informasi Wisata
+                </h2>
+                <p class="mt-3 text-soil-600">
+                  Butuh panduan rute, pemesanan homestay, atau paket rombongan? Hubungi sekretariat Pokdarwis Desa Sukamaju.
+                </p>
+              </div>
+
+              <div class="rounded-3xl bg-white p-6 shadow-sm border border-sand-200 space-y-4">
+                <div class="flex items-start gap-3.5">
+                  <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-forest-100 text-forest-800">
+                    <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-soil-600">Alamat Lengkap</p>
+                    <p id="contact-address" class="text-sm font-medium text-forest-900 mt-0.5">
+                      Jl. Raya Lembah Asri No. 18, Desa Sukamaju, Kec. Lembah Asri, Kab. Harmoni 55582
+                    </p>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 border-t border-sand-100">
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-soil-600">WhatsApp Resmi</p>
+                    <a
+                      id="contact-wa-link"
+                      href="#"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="text-sm font-semibold text-terracotta-600 hover:underline mt-0.5 inline-block"
+                    >
+                      +62 812-3456-7890
+                    </a>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-soil-600">Email</p>
+                    <a
+                      id="contact-email-link"
+                      href="mailto:halo@jelajahdesa-sukamaju.id"
+                      class="text-sm font-semibold text-forest-800 hover:underline mt-0.5 inline-block"
+                    >
+                      halo@jelajahdesa-sukamaju.id
+                    </a>
+                  </div>
+                </div>
+
+                <div class="pt-2 border-t border-sand-100 flex flex-wrap items-center justify-between gap-3">
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-soil-600">Jam Layanan Wisata</p>
+                    <p id="contact-hours" class="text-sm font-medium text-soil-800 mt-0.5">
+                      Setiap hari, 07.00 – 17.30 WIB
+                    </p>
+                  </div>
+                  <a
+                    id="maps-direct-link"
+                    href="https://maps.google.com/?q=Desa+Wisata+Indonesia"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-1.5 rounded-full bg-forest-800 px-4 py-2 text-xs font-semibold text-white hover:bg-forest-700"
+                  >
+                    Buka Google Maps
+                  </a>
+                </div>
+              </div>
+
+              <!-- Embedded Map -->
+              <div class="overflow-hidden rounded-3xl border border-sand-200 shadow-md bg-white">
+                <iframe
+                  id="maps-iframe"
+                  title="Peta Lokasi Desa Wisata Sukamaju"
+                  src="https://www.google.com/maps?q=Desa+Wisata+Indonesia&output=embed"
+                  class="h-64 w-full border-0"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+
+            <!-- Quick Message Form -->
+            <div class="lg:col-span-6 reveal">
+              <div class="rounded-3xl bg-white p-7 sm:p-9 shadow-lg border border-sand-200 h-full flex flex-col justify-between">
+                <div>
+                  <h3 class="font-display text-2xl font-bold text-forest-900">
+                    Kirim Pesan atau Tanya Paket Wisata
+                  </h3>
+                  <p class="mt-2 text-sm text-soil-600">
+                    Isi formulir singkat di bawah ini untuk memesan paket wisata, reservasi homestay, atau kunjungan edukasi.
+                  </p>
+
+                  <form id="contact-form" class="mt-6 space-y-4" novalidate>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                      <div>
+                        <label for="sender-name" class="block text-xs font-semibold uppercase tracking-wider text-soil-600 mb-1.5">
+                          Nama Lengkap
+                        </label>
+                        <input
+                          id="sender-name"
+                          name="name"
+                          type="text"
+                          required
+                          placeholder="Contoh: Budi Santoso"
+                          class="w-full rounded-xl border border-sand-200 bg-cream-50/70 px-4 py-3 text-sm text-soil-800 focus:border-forest-700 focus:bg-white focus:outline-none focus:ring-2 focus:ring-forest-700/20"
+                        />
+                      </div>
+                      <div>
+                        <label for="sender-phone" class="block text-xs font-semibold uppercase tracking-wider text-soil-600 mb-1.5">
+                          No. WhatsApp / Email
+                        </label>
+                        <input
+                          id="sender-phone"
+                          name="contact"
+                          type="text"
+                          required
+                          placeholder="0812xxxx / email@anda.com"
+                          class="w-full rounded-xl border border-sand-200 bg-cream-50/70 px-4 py-3 text-sm text-soil-800 focus:border-forest-700 focus:bg-white focus:outline-none focus:ring-2 focus:ring-forest-700/20"
+                        />
+                      </div>
+                    </div>
+
+                    <div>
+                      <label for="visit-interest" class="block text-xs font-semibold uppercase tracking-wider text-soil-600 mb-1.5">
+                        Keperluan Kunjungan
+                      </label>
+                      <select
+                        id="visit-interest"
+                        name="interest"
+                        class="w-full rounded-xl border border-sand-200 bg-cream-50/70 px-4 py-3 text-sm text-soil-800 focus:border-forest-700 focus:bg-white focus:outline-none focus:ring-2 focus:ring-forest-700/20"
+                      >
+                        <option value="Paket Wisata Keluarga">Paket Wisata Keluarga</option>
+                        <option value="Reservasi Homestay Joglo">Reservasi Homestay Joglo</option>
+                        <option value="Kunjungan Edukasi / Sekolah">Kunjungan Edukasi / Sekolah</option>
+                        <option value="Pemesanan Produk UMKM">Pemesanan Produk UMKM</option>
+                        <option value="Informasi Lainnya">Informasi Lainnya</option>
+                      </select>
+                    </div>
+
+                    <div>
+                      <label for="sender-message" class="block text-xs font-semibold uppercase tracking-wider text-soil-600 mb-1.5">
+                        Pesan Singkat
+                      </label>
+                      <textarea
+                        id="sender-message"
+                        name="message"
+                        rows="4"
+                        required
+                        placeholder="Tuliskan rencana tanggal kunjungan, jumlah peserta, atau pertanyaan Anda..."
+                        class="w-full rounded-xl border border-sand-200 bg-cream-50/70 px-4 py-3 text-sm text-soil-800 focus:border-forest-700 focus:bg-white focus:outline-none focus:ring-2 focus:ring-forest-700/20"
+                      ></textarea>
+                    </div>
+
+                    <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                      <button
+                        type="submit"
+                        class="flex-1 inline-flex items-center justify-center gap-2 rounded-full bg-forest-800 px-6 py-3.5 text-sm font-semibold text-white shadow-md transition hover:bg-forest-700 active:scale-[0.99]"
+                      >
+                        <span>Kirim Pesan</span>
+                        <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                          <path stroke-linecap="round" stroke-linejoin="round" d="M6 12 3.269 3.125A59.769 59.769 0 0 1 21.485 12 59.768 59.768 0 0 1 3.27 20.875L5.999 12Zm0 0h7.5" />
+                        </svg>
+                      </button>
+
+                      <button
+                        id="send-via-wa-btn"
+                        type="button"
+                        class="inline-flex items-center justify-center gap-2 rounded-full bg-terracotta-500 px-6 py-3.5 text-sm font-semibold text-white shadow-md transition hover:bg-terracotta-600"
+                      >
+                        Lanjut via WhatsApp
+                      </button>
+                    </div>
+                  </form>
+                </div>
+
+                <p class="mt-5 text-xs text-soil-600 border-t border-sand-100 pt-4">
+                  Catatan: Formulir terhubung ke notifikasi browser dan siap dihubungkan ke layanan email/WhatsApp desa.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-forest-900 text-cream-50 pt-14 pb-8">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-white/10">
+          <div class="md:col-span-5">
+            <div class="flex items-center gap-3">
+              <img src="./assets/images/favicon.svg" alt="Logo Jelajah Desa" class="h-10 w-10 rounded-xl" />
+              <div>
+                <p class="font-display text-xl font-bold text-white">Jelajah Desa</p>
+                <p class="text-xs text-gold-400 uppercase tracking-wider">Desa Wisata Sukamaju</p>
+              </div>
+            </div>
+            <p class="mt-4 text-sm text-cream-50/75 leading-relaxed max-w-md">
+              Platform resmi promosi potensi alam, pelestarian budaya lokal, kuliner tradisional, dan pemberdayaan UMKM Desa Sukamaju.
+            </p>
+          </div>
+
+          <div class="md:col-span-3">
+            <h4 class="text-xs font-bold uppercase tracking-wider text-gold-400">Navigasi Cepat</h4>
+            <ul class="mt-4 space-y-2.5 text-sm text-cream-50/80">
+              <li><a href="#tentang-desa" class="hover:text-white transition">Tentang Desa</a></li>
+              <li><a href="#destinasi" class="hover:text-white transition">Destinasi Wisata</a></li>
+              <li><a href="#budaya-kuliner" class="hover:text-white transition">Budaya &amp; Kuliner</a></li>
+              <li><a href="#umkm" class="hover:text-white transition">Produk UMKM</a></li>
+              <li><a href="#galeri" class="hover:text-white transition">Galeri &amp; Agenda</a></li>
+            </ul>
+          </div>
+
+          <div class="md:col-span-4">
+            <h4 class="text-xs font-bold uppercase tracking-wider text-gold-400">Media Sosial Resmi</h4>
+            <p class="mt-4 text-sm text-cream-50/75">
+              Ikuti kabar festival terbaru dan suasana harian desa di kanal resmi kami:
+            </p>
+            <div class="mt-4 flex items-center gap-3">
+              <a
+                id="social-instagram"
+                href="https://instagram.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram Jelajah Desa"
+                class="flex h-10 w-10 items-center justify-center rounded-full border border-white/20 bg-white/5 text-white transition hover:bg-terracotta-500 hover:border-terracotta-500"
+              >
+                <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5a4.25 4.25 0 0 0 4.25 4.25h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5a4.25 4.25 0 0 0-4.25-4.25h-8.5Zm9.5 2a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Z" />
+                </svg>
+              </a>
+              <a
+                id="social-youtube"
+                href="https://youtube.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="YouTube Jelajah Desa"
+                class="flex h-10 w-10 items-center justify-center rounded-full border border-white/20 bg-white/5 text-white transition hover:bg-terracotta-500 hover:border-terracotta-500"
+              >
+                <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.94C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.47a2.75 2.75 0 0 0-1.94 1.94C1.95 8.9 1.95 12 1.95 12s0 3.1.47 4.81a2.75 2.75 0 0 0 1.94 1.94c1.71.47 7.64.47 7.64.47s5.93 0 7.64-.47a2.75 2.75 0 0 0 1.94-1.94c.47-1.71.47-4.81.47-4.81s0-3.1-.47-4.81ZM10 15V9l5.2 3L10 15Z" />
+                </svg>
+              </a>
+              <a
+                id="social-tiktok"
+                href="https://tiktok.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="TikTok Jelajah Desa"
+                class="flex h-10 w-10 items-center justify-center rounded-full border border-white/20 bg-white/5 text-white transition hover:bg-terracotta-500 hover:border-terracotta-500"
+              >
+                <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M16.6 5.82s.51.5 0 0A4.278 4.278 0 0 1 15.54 3h-3.09v12.4a2.592 2.592 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48Z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-cream-50/65">
+          <p>&copy; <span id="current-year">2026</span> Jelajah Desa — Desa Wisata Sukamaju. Seluruh hak cipta dilindungi.</p>
+          <p>Dibangun untuk wisata desa berkelanjutan &amp; pemberdayaan ekonomi lokal.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ==================== FLOATING WHATSAPP BUTTON ==================== -->
+    <a
+      id="floating-wa-btn"
+      href="#"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Pesan paket wisata atau homestay via WhatsApp"
+      class="wa-pulse fixed bottom-6 right-6 z-40 group flex items-center gap-3 rounded-full bg-[#25D366] px-4 py-3.5 text-white shadow-2xl transition-transform hover:scale-105"
+    >
+      <svg class="h-6 w-6 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+        <path d="M12.03 2C6.5 2 2 6.5 2 12.03c0 1.77.46 3.5 1.34 5.02L2 22l5.09-1.33a9.98 9.98 0 0 0 4.94 1.31h.01c5.52 0 10.02-4.5 10.02-10.02C22.06 6.5 17.56 2 12.03 2Zm5.82 14.23c-.25.7-1.44 1.34-1.99 1.42-.51.08-1.15.11-1.86-.11-.43-.14-.98-.32-1.69-.63-2.98-1.28-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.38.79-.38.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.06.91 2.21.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.31.4-.44.54-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.02 1.12.99 2.06 1.3 2.36 1.45.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.96.3.15.5.22.57.34.08.12.08.7-.17 1.4Z" />
+      </svg>
+      <span class="hidden sm:inline text-sm font-semibold pr-1">Paket Wisata &amp; Homestay</span>
+    </a>
+
+    <!-- ==================== LIGHTBOX MODAL ==================== -->
+    <div
+      id="lightbox-modal"
+      class="lightbox-backdrop fixed inset-0 z-50 hidden items-center justify-center p-4"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Pratinjau Foto Galeri"
+    >
+      <button
+        id="lightbox-close"
+        type="button"
+        aria-label="Tutup galeri"
+        class="absolute right-5 top-5 rounded-full bg-white/15 p-3 text-white transition hover:bg-white/25"
+      >
+        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <div class="relative max-w-4xl w-full flex flex-col items-center">
+        <img
+          id="lightbox-img"
+          src=""
+          alt=""
+          class="max-h-[78vh] w-auto rounded-2xl shadow-2xl object-contain"
+        />
+        <div class="mt-4 flex items-center justify-between gap-4 w-full text-white px-2">
+          <button
+            id="lightbox-prev"
+            type="button"
+            class="rounded-full bg-white/15 px-4 py-2 text-sm font-medium hover:bg-white/25"
+          >
+            &larr; Sebelumnya
+          </button>
+          <p id="lightbox-caption" class="text-sm sm:text-base font-medium text-center text-cream-50"></p>
+          <button
+            id="lightbox-next"
+            type="button"
+            class="rounded-full bg-white/15 px-4 py-2 text-sm font-medium hover:bg-white/25"
+          >
+            Berikutnya &rarr;
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== TOAST NOTIFICATION ==================== -->
+    <div
+      id="toast"
+      role="status"
+      aria-live="polite"
+      class="pointer-events-none fixed bottom-24 right-6 z-50 translate-y-4 opacity-0 transition-all duration-300"
+    >
+      <div class="rounded-2xl bg-forest-800 px-5 py-3.5 text-sm font-medium text-white shadow-xl border border-gold-500/40 max-w-sm">
+        <p id="toast-message"></p>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="./js/data.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
