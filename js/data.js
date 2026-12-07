@@ -6,7 +6,7 @@
 
 window.JELAJAH_DESA_DATA = {
   village: {
-    brandName: "Jelajah Desa",
+    brandName: "Jelajah Desa Kobar",
     villageName: "Desa Wisata Sukamaju",
     locationShort: "Kec. Lembah Asri, Kab. Harmoni",
     addressFull:
