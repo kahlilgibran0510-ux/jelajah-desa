@@ -36,7 +36,6 @@
 
   // 1. Inisialisasi Informasi Desa & Tautan Dinamis
   function initVillageInfo() {
-    const subtitle = document.getElementById("nav-subtitle");
     const heroBadge = document.getElementById("hero-location-badge");
     const addressEl = document.getElementById("contact-address");
     const waLink = document.getElementById("contact-wa-link");
@@ -48,7 +47,6 @@
     const umkmAllWa = document.getElementById("umkm-all-wa");
     const yearEl = document.getElementById("current-year");
 
-    if (subtitle) subtitle.textContent = village.villageName;
     if (heroBadge) heroBadge.textContent = `${village.villageName} • ${village.locationShort}`;
     if (addressEl) addressEl.textContent = village.addressFull;
     if (hoursEl) hoursEl.textContent = village.openingHours;
