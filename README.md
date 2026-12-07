@@ -1,6 +1,6 @@
-# Jelajah Desa — Website Profil & Wisata Desa
+# Jelajah Desa Kobar — Website Profil & Wisata Desa
 
-Website profil desa wisata yang modern, hangat, dan responsif untuk memperkenalkan potensi alam, pelestarian budaya, kuliner tradisional, produk UMKM lokal, serta agenda festival di **Desa Wisata Sukamaju**.
+Website profil desa wisata yang modern, hangat, dan responsif untuk memperkenalkan potensi alam, pelestarian budaya, kuliner tradisional, produk UMKM lokal, serta agenda festival di **Desa Se - Kabupaten Kotawaringin Barat**.
 
 Dibangun menggunakan **HTML5**, **Tailwind CSS**, **CSS3**, dan **JavaScript modular** tanpa perlu proses build yang rumit, sehingga siap langsung dijalankan secara lokal maupun di-deploy gratis ke **GitHub Pages** atau **Vercel**.
 

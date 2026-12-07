@@ -7,19 +7,18 @@
 window.JELAJAH_DESA_DATA = {
   village: {
     brandName: "Jelajah Desa Kobar",
-    villageName: "Desa Wisata Sukamaju",
-    locationShort: "Kec. Lembah Asri, Kab. Harmoni",
-    addressFull:
-      "Jl. Raya Lembah Asri No. 18, Desa Sukamaju, Kec. Lembah Asri, Kab. Harmoni 55582",
+    villageName: "Desa Se",
+    locationShort: "Kabupaten Kotawaringin Barat",
+    addressFull: "Desa Se, Kabupaten Kotawaringin Barat",
     whatsappNumber: "6281234567890", // Format internasional tanpa '+' atau '0' di depan
-    email: "halo@jelajahdesa-sukamaju.id",
+    email: "halo@jelajahdesa-kobar.id",
     openingHours: "Setiap hari, 07.00 – 17.30 WIB",
     instagram: "https://instagram.com",
     youtube: "https://youtube.com",
     tiktok: "https://tiktok.com",
     mapsEmbedUrl:
-      "https://www.google.com/maps?q=Desa+Wisata+Indonesia&output=embed",
-    mapsDirectUrl: "https://maps.google.com/?q=Desa+Wisata+Indonesia",
+      "https://www.google.com/maps?q=Kabupaten+Kotawaringin+Barat&output=embed",
+    mapsDirectUrl: "https://maps.google.com/?q=Kabupaten+Kotawaringin+Barat",
   },
 
   destinations: [
@@ -119,7 +118,7 @@ window.JELAJAH_DESA_DATA = {
       id: "paket-kuliner-nasi-liwet",
       name: "Paket Bancakan Nasi Liwet Daun Pisang",
       category: "Kuliner Khas",
-      maker: "Dapur Ibu PKK Sukamaju",
+      maker: "Dapur Ibu PKK Desa Se",
       price: "Rp 35.000 / porsi",
       image: "./assets/images/umkm-culinary.jpg",
       alt: "Sajian nasi liwet daun pisang dengan lauk tradisional dan sambal desa",
@@ -174,7 +173,7 @@ window.JELAJAH_DESA_DATA = {
     {
       month: "AGU",
       day: "17",
-      title: "Jelajah Trail Lembah Asri & Lampion Senja",
+      title: "Jelajah Trail Desa Se & Lampion Senja",
       time: "06.00 – 21.00 WIB",
       location: "Air Terjun Tirta Asri – Bukit Harapan",
       description:
@@ -186,7 +185,7 @@ window.JELAJAH_DESA_DATA = {
   gallery: [
     {
       src: "./assets/images/hero-village.jpg",
-      alt: "Pagi berkabut di terasering sawah dan Joglo Desa Sukamaju",
+      alt: "Pagi berkabut di terasering sawah dan Joglo Desa Se",
       caption: "Sunrise Emas di Terasering Lembah Hijau",
       category: "Panorama",
     },
