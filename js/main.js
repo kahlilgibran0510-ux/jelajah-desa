@@ -99,10 +99,10 @@
     function updateNavbarOnScroll() {
       if (!navbar) return;
       if (window.scrollY > 40) {
-        navbar.classList.add("navbar-scrolled", "text-forest-900");
+        navbar.classList.add("navbar-scrolled", "text-obsidian-950");
         navbar.classList.remove("navbar-transparent", "text-white");
       } else {
-        navbar.classList.remove("navbar-scrolled", "text-forest-900");
+        navbar.classList.remove("navbar-scrolled", "text-obsidian-950");
         navbar.classList.add("navbar-transparent", "text-white");
       }
     }
@@ -144,9 +144,9 @@
     let searchQuery = "";
 
     const categoryBadgeColor = {
-      Alam: "bg-forest-800 text-white",
-      Budaya: "bg-terracotta-500 text-white",
-      Edukasi: "bg-gold-500 text-forest-900",
+      Alam: "bg-obsidian-950 text-sun-400",
+      Budaya: "bg-sun-400 text-obsidian-950",
+      Edukasi: "bg-white text-obsidian-950 ring-1 ring-obsidian-950/20",
     };
 
     function renderDestinations() {
@@ -176,10 +176,10 @@
           const waHref = createWhatsAppUrl(
             `Halo ${village.villageName}, saya tertarik berkunjung ke "${item.name}". Mohon info rute dan paket wisatanya.`
           );
-          const badgeStyle = categoryBadgeColor[item.category] || "bg-forest-800 text-white";
+          const badgeStyle = categoryBadgeColor[item.category] || "bg-obsidian-950 text-sun-400";
 
           return `
-            <article class="card-nature flex flex-col overflow-hidden rounded-3xl border border-sand-200 bg-white shadow-sm">
+            <article class="card-nature flex flex-col overflow-hidden rounded-3xl border border-paper-200 bg-white shadow-sm">
               <div class="relative h-56 overflow-hidden">
                 <img
                   src="${item.image}"
@@ -191,31 +191,31 @@
                   <span class="rounded-full px-3 py-1 text-xs font-bold shadow-sm ${badgeStyle}">
                     ${item.category}
                   </span>
-                  <span class="rounded-full bg-white/90 px-3 py-1 text-[11px] font-semibold text-forest-900 backdrop-blur-sm">
+                  <span class="rounded-full bg-obsidian-950/85 px-3 py-1 text-[11px] font-semibold text-white backdrop-blur-sm">
                     ${item.badge}
                   </span>
                 </div>
               </div>
 
               <div class="flex flex-1 flex-col p-6">
-                <p class="text-xs font-semibold uppercase tracking-wider text-terracotta-600">
+                <p class="text-xs font-bold uppercase tracking-wider text-sun-700">
                   ${item.location}
                 </p>
-                <h3 class="mt-1.5 font-display text-xl font-bold text-forest-900 leading-snug">
+                <h3 class="mt-1.5 font-display text-xl font-bold text-obsidian-950 leading-snug">
                   ${item.name}
                 </h3>
-                <p class="mt-2.5 text-sm text-soil-600 leading-relaxed flex-1">
+                <p class="mt-2.5 text-sm text-paper-600 leading-relaxed flex-1">
                   ${item.description}
                 </p>
 
-                <div class="mt-5 grid grid-cols-2 gap-3 rounded-2xl bg-cream-50 p-3 text-xs border border-sand-100">
+                <div class="mt-5 grid grid-cols-2 gap-3 rounded-2xl bg-paper-100 p-3 text-xs border border-paper-200">
                   <div>
-                    <span class="block text-soil-600">Jam Buka</span>
-                    <span class="font-semibold text-forest-900">${item.hours}</span>
+                    <span class="block text-paper-600">Jam Buka</span>
+                    <span class="font-semibold text-obsidian-950">${item.hours}</span>
                   </div>
                   <div>
-                    <span class="block text-soil-600">Tiket Masuk</span>
-                    <span class="font-semibold text-terracotta-600">${item.price}</span>
+                    <span class="block text-paper-600">Tiket Masuk</span>
+                    <span class="font-bold text-obsidian-950">${item.price}</span>
                   </div>
                 </div>
 
@@ -223,7 +223,7 @@
                   href="${waHref}"
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="mt-4 inline-flex items-center justify-center gap-2 rounded-full bg-forest-100 px-4 py-2.5 text-sm font-semibold text-forest-800 transition hover:bg-forest-800 hover:text-white"
+                  class="mt-4 inline-flex items-center justify-center gap-2 rounded-full bg-obsidian-950 px-4 py-2.5 text-sm font-semibold text-sun-400 transition hover:bg-sun-400 hover:text-obsidian-950"
                 >
                   <span>Tanya Paket &amp; Rute</span>
                   <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
@@ -280,7 +280,7 @@
         );
 
         return `
-          <article class="card-nature flex flex-col overflow-hidden rounded-3xl border border-sand-200 bg-white shadow-sm">
+          <article class="card-nature flex flex-col overflow-hidden rounded-3xl border border-paper-200 bg-white shadow-sm">
             <div class="relative h-48 overflow-hidden">
               <img
                 src="${product.image}"
@@ -288,29 +288,29 @@
                 class="h-full w-full object-cover"
                 loading="lazy"
               />
-              <span class="absolute left-3 top-3 rounded-full bg-cream-50/95 px-3 py-1 text-[11px] font-bold text-forest-800 shadow-sm">
+              <span class="absolute left-3 top-3 rounded-full bg-obsidian-950 px-3 py-1 text-[11px] font-bold text-sun-400 shadow-sm">
                 ${product.category}
               </span>
             </div>
 
             <div class="flex flex-1 flex-col p-5">
-              <p class="text-xs font-medium text-soil-600">${product.maker}</p>
-              <h3 class="mt-1 font-display text-lg font-bold text-forest-900 leading-snug">
+              <p class="text-xs font-medium text-paper-600">${product.maker}</p>
+              <h3 class="mt-1 font-display text-lg font-bold text-obsidian-950 leading-snug">
                 ${product.name}
               </h3>
-              <p class="mt-2 text-sm text-soil-600 leading-relaxed flex-1">
+              <p class="mt-2 text-sm text-paper-600 leading-relaxed flex-1">
                 ${product.description}
               </p>
 
-              <div class="mt-4 pt-3 border-t border-sand-100 flex items-center justify-between">
-                <span class="text-base font-bold text-terracotta-600">${product.price}</span>
+              <div class="mt-4 pt-3 border-t border-paper-200 flex items-center justify-between">
+                <span class="text-base font-bold text-obsidian-950">${product.price}</span>
               </div>
 
               <a
                 href="${waHref}"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="mt-3 inline-flex items-center justify-center gap-2 rounded-full bg-[#25D366] px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#1fb857]"
+                class="mt-3 inline-flex items-center justify-center gap-2 rounded-full bg-sun-400 px-4 py-2.5 text-sm font-bold text-obsidian-950 shadow-sm transition hover:bg-obsidian-950 hover:text-sun-400"
               >
                 <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
                   <path d="M12.03 2C6.5 2 2 6.5 2 12.03c0 1.77.46 3.5 1.34 5.02L2 22l5.09-1.33a9.98 9.98 0 0 0 4.94 1.31h.01c5.52 0 10.02-4.5 10.02-10.02C22.06 6.5 17.56 2 12.03 2Z" />
@@ -344,7 +344,7 @@
           <button
             type="button"
             data-gallery-index="${idx}"
-            class="group relative overflow-hidden rounded-3xl border border-sand-200 bg-white shadow-sm text-left focus:outline-none focus:ring-2 focus:ring-forest-800"
+            class="group relative overflow-hidden rounded-3xl border border-paper-200 bg-white shadow-sm text-left focus:outline-none focus:ring-2 focus:ring-obsidian-950"
           >
             <div class="h-64 overflow-hidden">
               <img
@@ -355,9 +355,9 @@
               />
             </div>
             <div
-              class="absolute inset-0 bg-gradient-to-t from-forest-900/85 via-forest-900/15 to-transparent opacity-90 transition group-hover:opacity-100 flex flex-col justify-end p-5"
+              class="absolute inset-0 bg-gradient-to-t from-obsidian-950/90 via-obsidian-950/20 to-transparent opacity-90 transition group-hover:opacity-100 flex flex-col justify-end p-5"
             >
-              <span class="text-[11px] font-bold uppercase tracking-wider text-gold-400">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-sun-400">
                 ${photo.category}
               </span>
               <p class="mt-1 font-display text-lg font-semibold text-white">
@@ -425,34 +425,34 @@
         );
 
         return `
-          <article class="card-nature flex flex-col justify-between rounded-3xl border border-sand-200 bg-white p-6 shadow-sm">
+          <article class="card-nature flex flex-col justify-between rounded-3xl border border-paper-200 bg-white p-6 shadow-sm">
             <div>
               <div class="flex items-start justify-between gap-4">
-                <div class="flex h-16 w-16 shrink-0 flex-col items-center justify-center rounded-2xl bg-forest-800 text-white shadow-sm">
-                  <span class="text-[11px] font-bold uppercase tracking-wider text-gold-400">${ev.month}</span>
+                <div class="flex h-16 w-16 shrink-0 flex-col items-center justify-center rounded-2xl bg-obsidian-950 text-white shadow-sm">
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-sun-400">${ev.month}</span>
                   <span class="font-display text-2xl font-bold leading-none mt-0.5">${ev.day}</span>
                 </div>
-                <span class="rounded-full bg-sand-100 px-3 py-1 text-xs font-semibold text-terracotta-600">
+                <span class="rounded-full bg-sun-100 px-3 py-1 text-xs font-bold text-obsidian-950">
                   ${ev.tag}
                 </span>
               </div>
 
-              <h4 class="mt-4 font-display text-xl font-bold text-forest-900 leading-snug">
+              <h4 class="mt-4 font-display text-xl font-bold text-obsidian-950 leading-snug">
                 ${ev.title}
               </h4>
-              <p class="mt-2 text-sm text-soil-600 leading-relaxed">
+              <p class="mt-2 text-sm text-paper-600 leading-relaxed">
                 ${ev.description}
               </p>
             </div>
 
-            <div class="mt-5 pt-4 border-t border-sand-100 space-y-1.5 text-xs text-soil-600">
-              <p><strong class="text-forest-900">Waktu:</strong> ${ev.time}</p>
-              <p><strong class="text-forest-900">Lokasi:</strong> ${ev.location}</p>
+            <div class="mt-5 pt-4 border-t border-paper-200 space-y-1.5 text-xs text-paper-600">
+              <p><strong class="text-obsidian-950">Waktu:</strong> ${ev.time}</p>
+              <p><strong class="text-obsidian-950">Lokasi:</strong> ${ev.location}</p>
               <a
                 href="${waHref}"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="mt-3 inline-flex items-center gap-1.5 font-semibold text-terracotta-600 hover:underline pt-1"
+                class="mt-3 inline-flex items-center gap-1.5 font-bold text-sun-700 hover:underline pt-1"
               >
                 Tanya Info Acara &rarr;
               </a>
@@ -478,23 +478,23 @@
           .join("");
 
         return `
-          <article class="card-nature flex flex-col justify-between rounded-3xl border border-sand-200 bg-white p-7 shadow-sm">
+          <article class="card-nature flex flex-col justify-between rounded-3xl border border-paper-200 bg-white p-7 shadow-sm">
             <div>
-              <div class="text-gold-500 text-base tracking-widest" aria-label="Rating ${item.rating} dari 5">
+              <div class="text-sun-500 text-base tracking-widest" aria-label="Rating ${item.rating} dari 5">
                 ${stars}
               </div>
-              <blockquote class="mt-4 text-soil-800 leading-relaxed text-sm sm:text-base">
+              <blockquote class="mt-4 text-obsidian-900 leading-relaxed text-sm sm:text-base">
                 "${item.quote}"
               </blockquote>
             </div>
 
-            <div class="mt-6 pt-4 border-t border-sand-100 flex items-center gap-3.5">
-              <div class="flex h-11 w-11 items-center justify-center rounded-full bg-forest-800 font-display font-bold text-gold-400">
+            <div class="mt-6 pt-4 border-t border-paper-200 flex items-center gap-3.5">
+              <div class="flex h-11 w-11 items-center justify-center rounded-full bg-obsidian-950 font-display font-bold text-sun-400">
                 ${initials}
               </div>
               <div>
-                <p class="font-semibold text-sm text-forest-900">${item.name}</p>
-                <p class="text-xs text-soil-600">${item.origin}</p>
+                <p class="font-semibold text-sm text-obsidian-950">${item.name}</p>
+                <p class="text-xs text-paper-600">${item.origin}</p>
               </div>
             </div>
           </article>
